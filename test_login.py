@@ -19,7 +19,7 @@ def test_invalid_login(page):
     login_page.open()
     login_page.login("Wrong", "wrong")
 
-    expect(page.locator("[data-test='error']"))
+    expect(page.locator("[data-test='error']")).to_be_visible()
 
         
 def test_add_to_cart(logged_in_page):
